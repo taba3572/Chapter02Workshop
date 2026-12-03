@@ -1,0 +1,16 @@
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\bin\Debug\net11.0\Chapter02Workshop.exe
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\bin\Debug\net11.0\Chapter02Workshop.deps.json
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\bin\Debug\net11.0\Chapter02Workshop.runtimeconfig.json
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\bin\Debug\net11.0\Chapter02Workshop.runtimeconfig.dev.json
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\bin\Debug\net11.0\Chapter02Workshop.dll
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\bin\Debug\net11.0\Chapter02Workshop.pdb
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\obj\Debug\net11.0\Chapter02Workshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\obj\Debug\net11.0\Chapter02Workshop.AssemblyInfoInputs.cache
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\obj\Debug\net11.0\Chapter02Workshop.AssemblyInfo.cs
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\obj\Debug\net11.0\Chapter02Workshop.csproj.CoreCompileInputs.cache
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\obj\Debug\net11.0\Chapter02Workshop.dll
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\obj\Debug\net11.0\refint\Chapter02Workshop.dll
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\obj\Debug\net11.0\Chapter02Workshop.pdb
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\obj\Debug\net11.0\Chapter02Workshop.genruntimeconfig.cache
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\obj\Debug\net11.0\ref\Chapter02Workshop.dll
+C:\Users\taba3\OneDrive\Desktop\งานอาจารย์ ขวัญชัย\workshop 2\Chapter02Workshop\obj\Debug\net11.0\Chapter0.55D4C3BC.Up2Date
